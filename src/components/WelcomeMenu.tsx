@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion, useReducedMotion, type TargetAndTransition } from 'motion/react';
-import { ArrowUpRight } from 'lucide-react';
 import { WELCOME_MENU_TILES, type AppView, type Language } from '../data/mcvmData';
 import { EditorialImage } from './EditorialImage';
 import { WavingVenezuelaFlag } from './WavingVenezuelaFlag';
@@ -162,7 +161,7 @@ export function WelcomeMenu({ lang, darkMode, onNavigate }: WelcomeMenuProps) {
               <button
                 type="button"
                 onClick={() => onNavigate(tile.id)}
-                className="group relative w-full h-full overflow-hidden rounded-xl border border-t-white/65 border-l-white/40 border-r-black/35 border-b-black/60 bg-[#141B25] text-left flex flex-col justify-between shadow-[0_6px_0_rgba(8,14,28,0.65),0_18px_32px_-4px_rgba(4,9,20,0.62)] hover:shadow-[0_8px_0_rgba(8,14,28,0.62),0_24px_42px_-4px_rgba(4,9,20,0.72)] hover:-translate-y-1 active:translate-y-[3px] active:shadow-[0_2px_0_rgba(8,14,28,0.72),0_6px_14px_rgba(4,9,20,0.55)] transition-all duration-150 focus-visible:ring-2 focus-visible:ring-white cursor-pointer"
+                className="group relative w-full h-full overflow-hidden rounded-xl border border-t-white/65 border-l-white/40 border-r-black/35 border-b-black/60 bg-[#141B25] text-left flex flex-col justify-end shadow-[0_6px_0_rgba(8,14,28,0.65),0_18px_32px_-4px_rgba(4,9,20,0.62)] hover:shadow-[0_8px_0_rgba(8,14,28,0.62),0_24px_42px_-4px_rgba(4,9,20,0.72)] hover:-translate-y-1 active:translate-y-[3px] active:shadow-[0_2px_0_rgba(8,14,28,0.72),0_6px_14px_rgba(4,9,20,0.55)] transition-all duration-150 focus-visible:ring-2 focus-visible:ring-white cursor-pointer"
               >
                 {/* Authentic MCVM site photograph */}
                 <EditorialImage
@@ -184,16 +183,6 @@ export function WelcomeMenu({ lang, darkMode, onNavigate }: WelcomeMenuProps) {
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-0 rounded-xl shadow-[inset_0_2px_2px_rgba(255,255,255,0.45),inset_1px_0_1px_rgba(255,255,255,0.22),inset_0_-4px_6px_rgba(0,0,0,0.58)]"
                 />
-
-                {/* Top-right arrow affordance */}
-                <div className="relative z-10 px-3.5 pt-3 flex items-center justify-end">
-                  <span
-                    aria-hidden="true"
-                    className="w-7 h-7 rounded-md bg-white/18 backdrop-blur-xs text-white flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:bg-white group-hover:text-[#14181F]"
-                  >
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </span>
-                </div>
 
                 {/* Bottom row: crisp title + full subtitle without ellipsis */}
                 <div className="relative z-10 px-3.5 pb-3">

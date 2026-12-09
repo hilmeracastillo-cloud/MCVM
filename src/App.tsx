@@ -83,11 +83,11 @@ export default function App() {
 
       {/* Strict 3-Zone Top Bar Contract */}
       <header className="shrink-0 z-40 bg-[#FAF9F6]/95 dark:bg-[#0D1117]/95 backdrop-blur-sm border-b border-[#E5E2DA] dark:border-[#232B36]">
-        {/* Restrained civic tricolor hairline */}
-        <div className="h-[2px] w-full flex" aria-hidden="true">
-          <div className="flex-1 bg-[#D4A017]" />
-          <div className="flex-1 bg-[#163A70]" />
-          <div className="flex-1 bg-[#9E2A2B]" />
+        {/* Crisp Venezuelan tricolor line above the top menu */}
+        <div className="h-1.5 w-full flex" aria-hidden="true">
+          <div className="flex-1 bg-[#F5C419]" />
+          <div className="flex-1 bg-[#003087]" />
+          <div className="flex-1 bg-[#C8102E]" />
         </div>
 
         <div className="max-w-7xl mx-auto px-5 lg:px-10 h-13 flex items-center justify-between gap-8">

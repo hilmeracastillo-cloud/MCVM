@@ -125,6 +125,18 @@ export interface SocialDispatch {
   url: string;
 }
 
+export interface XPost {
+  id: string;
+  authorName: string;
+  handle: string;
+  topic: string;
+  topicEn: string;
+  text: string;
+  textEn: string;
+  image: string;
+  url: string;
+}
+
 export const MCVM_LOGO = '/src/assets/mcvm/logo-color.jpg';
 
 export const WELCOME_MENU_TILES: MenuTile[] = [
@@ -962,3 +974,67 @@ export const SOCIAL_DISPATCHES: SocialDispatch[] = [
     url: 'https://www.instagram.com/mc.venezolanosenelmundo/',
   },
 ];
+
+export const X_OFFICIAL_POSTS: XPost[] = [
+  {
+    id: '2122390309799862419',
+    authorName: 'Movimiento Ciudadano Venezolanos en el Mundo',
+    handle: '@mcvm_oficial',
+    topic: 'Derechos Humanos',
+    topicEn: 'Human Rights',
+    text: 'OVP denuncia nueva muerte bajo custodia: recluso Blas Federico Mendoza Gallardo fallece por complicaciones de salud en la cárcel de El Marite.',
+    textEn:
+      'OVP denounces a new death in custody: inmate Blas Federico Mendoza Gallardo dies from health complications at El Marite prison.',
+    image: '/src/assets/mcvm/social/p1.webp',
+    url: 'https://x.com/mcvm_oficial/status/2122390309799862419',
+  },
+  {
+    id: '2122363783058534846',
+    authorName: 'Movimiento Ciudadano Venezolanos en el Mundo',
+    handle: '@mcvm_oficial',
+    topic: 'Orgullo Nacional',
+    topicEn: 'National Pride',
+    text: '¡Orgullo nacional! Venezuela se consagra campeona del Mundial de Béisbol Sub-23 tras vencer a Australia en Managua.',
+    textEn:
+      'National pride! Venezuela is crowned champion of the U-23 Baseball World Cup after defeating Australia in Managua.',
+    image: '/src/assets/mcvm/social/p2.webp',
+    url: 'https://x.com/mcvm_oficial/status/2122363783058534846',
+  },
+  {
+    id: '2122363162481820139',
+    authorName: 'Movimiento Ciudadano Venezolanos en el Mundo',
+    handle: '@mcvm_oficial',
+    topic: 'Sociedad',
+    topicEn: 'Society',
+    text: 'Paro nacional paraliza escuelas, universidades y hospitales en Venezuela ante exigencias de salarios y aguinaldos dignos.',
+    textEn:
+      'Nationwide strike halts schools, universities, and hospitals across Venezuela amid demands for dignified wages and year-end bonuses.',
+    image: '/src/assets/mcvm/social/p3.webp',
+    url: 'https://x.com/mcvm_oficial/status/2122363162481820139',
+  },
+  {
+    id: '2122342218728079837',
+    authorName: 'Movimiento Ciudadano Venezolanos en el Mundo',
+    handle: '@mcvm_oficial',
+    topic: 'Institucionalidad',
+    topicEn: 'Institutions',
+    text: 'Juan Miguel Matheus: el cronograma electoral se fijará según lo que establezca la Constitución y exige reformas profundas del sistema.',
+    textEn:
+      'Juan Miguel Matheus: the electoral calendar will be set strictly under the Constitution and requires deep systemic reforms.',
+    image: '/src/assets/mcvm/social/p4.webp',
+    url: 'https://x.com/mcvm_oficial/status/2122342218728079837',
+  },
+  {
+    id: 'mcvm-x-5',
+    authorName: 'Movimiento Ciudadano Venezolanos en el Mundo',
+    handle: '@mcvm_oficial',
+    topic: 'Presos Políticos',
+    topicEn: 'Political Prisoners',
+    text: 'David Alandete y la liberación de presos políticos en Venezuela: seguimiento a las gestiones internacionales por derechos humanos y justicia.',
+    textEn:
+      'David Alandete on the release of political prisoners in Venezuela: tracking international advocacy for human rights and justice.',
+    image: '/src/assets/mcvm/social/p5.webp',
+    url: 'https://x.com/mcvm_oficial',
+  },
+];
+
