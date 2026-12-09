@@ -1,0 +1,6 @@
+{
+  "name": "MCVM — Movimiento Ciudadano Venezolanos en el Mundo",
+  "description": "Portal cívico e informativo del Movimiento Ciudadano Venezolanos en el Mundo. Defensa de derechos de la diáspora, capítulos internacionales, comunicados y participación ciudadana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
